@@ -22,13 +22,13 @@ Experience reflected on the website:
 
 - [Enterprise Endpoint Platform Decision Model](https://danfashauer.github.io/work/endpoint-platform.html) — anonymized professional reconstruction of platform requirements, dependencies, trade-offs, and validation.
 - [Shared Device Trust Workflow](https://danfashauer.github.io/work/shared-device-trust.html) — anonymized professional reconstruction of shared/mobile device workflows and access dependencies.
-- [SignalGrid](https://danfashauer.github.io/work/signalgrid.html) — independent trust-orchestration concept; **not** a commercial product or employer production implementation.
+- [SignalGrid](https://danfashauer.github.io/work/signalgrid.html): flagship independent product, a working access-decision service built by an AI engineering team Dan directs. **No** customers, production deployment, or employer involvement. The page must list only capabilities that work today and must say what is not claimed.
 
 These samples communicate reasoning and implementation approach, with clear applied-experience vs. conceptual-work boundaries.
 
 ## Design and structure
 
-The static GitHub Pages website uses a responsive, accessible mid-century-modern-inspired design: warm ivory, olive, rust, strong typography, and restrained geometric elements. No build pipeline is required.
+The static GitHub Pages website uses one responsive, accessible mid-century-modern-inspired design on every page: warm ivory, olive, rust, Georgia headings, and restrained geometric elements. No build pipeline is required.
 
 - `index.html` — homepage, professional profile, experience, technical skills, and portfolio links
 - `work/` — detailed representative work samples
