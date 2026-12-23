@@ -22,7 +22,6 @@ Experience reflected on the website:
 
 - [Enterprise Endpoint Platform Decision Model](https://danfashauer.github.io/work/endpoint-platform.html) — anonymized professional reconstruction of platform requirements, dependencies, trade-offs, and validation.
 - [Shared Device Trust Workflow](https://danfashauer.github.io/work/shared-device-trust.html) — anonymized professional reconstruction of shared/mobile device workflows and access dependencies.
-- [SignalGrid](https://danfashauer.github.io/work/signalgrid.html): flagship independent product, a working access-decision service built by an AI engineering team Dan directs. **No** customers, production deployment, or employer involvement. The page must list only capabilities that work today and must say what is not claimed.
 
 These samples communicate reasoning and implementation approach, with clear applied-experience vs. conceptual-work boundaries.
 
